@@ -1,0 +1,48 @@
+.flex-0 {
+    /* flex-grow, flex-shrink, flex-basis */
+    flex: 0;
+}
+
+.flex-1 {
+    flex: 1 1 100px;
+}
+
+
+
+
+/* .item.item3 {
+    order: 1;
+}
+
+.item.item2 {
+    order: 2;
+} */
+
+
+
+
+.container.align-self {
+    height: 100px;
+}
+
+
+
+.align-self.auto .item5 {
+    align-self: auto;
+}
+
+.align-self.start .item5 {
+    align-self: flex-start;
+}
+
+.align-self.end .item5 {
+    align-self: flex-end;
+}
+
+.align-self.center .item5 {
+    align-self: center;
+}
+
+.align-self.stretch .item5 {
+    align-self: stretch;
+}

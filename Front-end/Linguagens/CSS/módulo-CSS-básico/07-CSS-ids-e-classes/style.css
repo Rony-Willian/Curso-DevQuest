@@ -1,0 +1,19 @@
+/* #descricao-videogame { 
+    background-color: red;
+}
+
+#descricao-pc {
+    background-color: brown;
+} */
+
+/* #descricao-videogame, #descricao-pc {
+    background-color: aqua;
+} */
+
+.descricao-produto {
+    background-color: orange;
+}
+
+.promocao {
+    border: solid 5px green;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsividade e media queries</title>
+
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <h1 class="logo">Logo</h1>
+        <nav>
+            <ul>
+                <li><a href="#quem-somos">Quem Somos</a></li>
+                <li><a href="#onde-estamos">Onde Estamos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="painel">
+            <div class="info">
+                <h1>Um filme do batman</h1>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, qui sequi! Architecto doloremque, ipsa, praesentium ab voluptates quidem maiores est reprehenderit facilis, similique quibusdam laudantium dignissimos veniam. Ipsa, hic tempora?
+                </p>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, qui sequi! Architecto doloremque, ipsa, praesentium ab voluptates quidem maiores est reprehenderit facilis, similique quibusdam laudantium dignissimos veniam. Ipsa, hic tempora?
+                </p>
+            </div>
+
+            <div class="image">
+                <picture>
+                    <source srcset="./images/batman-pequena.jpg" media="(max-width: 600px)">
+                    
+                    <img src="./images/batman.jpg" alt="filme do batman">
+                </picture>
+            </div>
+        </section>
+    </main>
+    
+</body>
+</html>

@@ -1,0 +1,16 @@
+a {
+    cursor: move;
+}
+
+a:visited {
+    color: violet;
+}
+
+a:active {
+    color: red;
+}
+
+a:hover {
+    background-color: red;
+    color: #fff;
+}

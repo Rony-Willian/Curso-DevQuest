@@ -1,0 +1,23 @@
+/* seletor::pseudo-elemento {
+    propriedades: valor;
+} */
+
+p::first-line {
+    color: aqua;
+}
+
+li::marker {
+    color: red;
+}
+
+.before::before {
+    content: url(images/favicon-32x32.png)
+}
+
+.after::after {
+    content: url(images/favicon-32x32.png)
+}
+
+.texto::before {
+    content: "teste";
+}

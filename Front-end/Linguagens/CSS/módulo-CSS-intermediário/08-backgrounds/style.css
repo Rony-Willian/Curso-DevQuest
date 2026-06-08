@@ -1,0 +1,42 @@
+p {
+    color: brown;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.bg {
+    background-color: lightgreen;
+    background-image: url(images/image.png);
+}
+
+.bg-image {
+    width: 509px;
+    height: 339px;
+}
+
+.bg-repeat {
+    background-repeat: no-repeat;
+    height: 540px;
+}
+
+.bg-size-cover {
+    background-size: cover;
+    height: 540px;
+}
+
+.bg-fixed {
+    background-attachment: fixed;
+    height: 540px;
+}
+
+.bg-position {
+    background-position: bottom right;
+    background-repeat: no-repeat;
+    height: 540px;
+}
+
+.bg-resumido {
+    height: 540px;
+    background: #000 url(images/image.png) 
+    no-repeat right top;
+}

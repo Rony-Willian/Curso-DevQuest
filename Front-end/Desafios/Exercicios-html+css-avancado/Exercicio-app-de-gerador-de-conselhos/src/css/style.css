@@ -1,0 +1,74 @@
+body {
+    font-family: 'Manrope';
+    font-weight: 800;
+    background: hsl(218, 23%, 16%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+p, h2 {
+    color: hsl(193, 38%, 86%);
+}
+
+.principal {
+    background: hsl(217, 19%, 24%);
+    width: 500px;
+    height: 300px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.card {
+    margin: 15px;
+    padding: 15px;
+}
+
+.info {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    padding-bottom: 35px;
+
+}
+
+.info h2 {
+    color: hsl(150, 100%, 66%);
+    font-size: 12px;
+    padding-bottom: 15px;
+    padding-top: 20px;
+    letter-spacing: 5px;
+}
+
+.info p {
+    font-size: 28px;
+    text-align: center;
+    width: 410px;
+}
+
+.image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column;
+}
+
+.image .advice-update {
+    border-radius: 50%;
+    background: hsl(150, 100%, 66%);
+    width: 60px;
+    height: 60px;
+    transform: translateY(85%);
+    border: none;
+    transition: 0.4s;
+}
+
+.image .advice-update:hover {
+    color: #53FFAB;
+    cursor: pointer;
+    box-shadow: 0 5px 15px hsl(150, 100%, 66%);
+}

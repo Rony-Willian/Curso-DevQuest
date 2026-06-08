@@ -1,0 +1,26 @@
+:root {
+    --cor-padrao: green;
+    --tamanho-do-texto: 30px;
+}
+
+h2 {
+    --cor-padrao: red;
+
+    color: var(--cor-padrao, yellow);
+    font-size: var(--tamanho-do-texto, 20px);
+}
+
+h3 {
+    color: var(--cor-padrao, yellow);
+    font-size: var(--tamanho-do-texto, 20px);
+}
+
+p {
+    color: var(--cor-padrao, yellow);
+    font-size: var(--tamanho-do-texto, 20px);
+}
+
+span {
+    color: var(--cor-padrao, yellow);
+    font-size: var(--tamanho-do-texto, 20px);
+}

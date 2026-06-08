@@ -1,0 +1,11 @@
+ul {
+    /* list-style-image: url(images); */
+
+    list-style: circle inside url(images/);
+}
+
+ul li {
+    border: 2px solid black;
+        
+    background-color: aqua;
+}

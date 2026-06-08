@@ -1,0 +1,63 @@
+.conteudo {
+    font-family: 'Roboto', sans-serif;
+    background-color: #F7F7F7;
+    max-width: 900px;
+
+    display: grid;
+    grid: 
+    "principal propaganda"
+    "principal outros-videos";
+    grid-gap: 15px;
+
+    padding: 35px;
+}
+
+.principal {
+    grid-area: principal;
+    width: 543px;
+}
+
+.propaganda {
+    grid-area: propaganda;
+}
+
+.outros-videos {
+    grid-area: outros-videos;
+}
+
+
+
+.principal h2 {
+    font-size: 18px;
+    padding-bottom: 8px;
+}
+
+.principal span {
+    font-size: 14px;
+}
+
+.principal p {
+    font-size: 16px;
+    line-height: 18.75px;
+    padding-top: 8px;
+}
+
+
+.outros-videos .container {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.outros-videos .container .info {
+    padding-left: 5px;
+}
+
+.outros-videos .container .info p {
+    font-size: 11px;
+    padding-bottom: 5px;
+}
+
+.outros-videos .container .info h3 {
+    font-size: 14px;
+    padding-bottom: 6px;
+}

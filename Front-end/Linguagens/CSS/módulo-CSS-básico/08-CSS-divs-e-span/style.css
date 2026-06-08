@@ -1,0 +1,8 @@
+.produto {
+    background-color: blue;
+}
+
+.produto span {
+    font-size: 24px;
+    color: white;
+}

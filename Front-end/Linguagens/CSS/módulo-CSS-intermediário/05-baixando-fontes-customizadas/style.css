@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'Paradise Love';
+    src: url('./fonts/ParadiseLove.otf'),
+    url('./fonts/ParadiseLove.ttf');
+}
+
+h1 {
+    font-family: 'Paradise Love';
+    font-weight: 300;
+}
