@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulando atributos e estilos DOM</title>
+</head>
+<body>
+    <h1>Manipulando estilos</h1>
+
+    <button onclick="alterarCorDeFundoPrimeiroPost()">Alterar Cor de Fundo do Primeiro Post</button>
+
+    <br>
+    <br>
+
+    <button onclick="aumentarFonteSegundoPost()">Aumentar Fonte</button>
+    <article class="post">
+        <p><strong>Rony Willian</strong> <span>@ronyHD - 10 min</span></p>
+        <p class="texto-post">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aspernatur ratione expedita debitis voluptates quidem praesentium voluptatem, vitae quia quos sequi et modi illum consequuntur porro, illo hic ducimus. Sint, exercitationem!</p>
+    </article>
+
+    <article class="post">
+        <p><strong>Rony Willian</strong> <span>@ronyHD - 10 min</span></p>
+        <p class="texto-post">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aspernatur ratione expedita debitis voluptates quidem praesentium voluptatem, vitae quia quos sequi et modi illum consequuntur porro, illo hic ducimus. Sint, exercitationem!</p>
+    </article>
+
+    <h2>Manipulando atributos</h2>
+
+    <button onclick="marcarRadio('M')">Marcar radio masculino</button>
+
+    <button onclick="marcarRadio('F')">Marcar radio feminino</button>
+
+    <br> <br>
+
+    Masculino <input type="radio" name="genero" id="genero-masculino">
+
+    Feminino <input type="radio" name="genero" id="genero-feminino">
+
+    <script src="./index.js"></script>
+</body>
+</html>

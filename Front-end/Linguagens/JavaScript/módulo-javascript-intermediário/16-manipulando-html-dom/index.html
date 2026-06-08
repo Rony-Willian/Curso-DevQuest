@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulando DOM</title>
+</head>
+<body>
+    <h1>Posts do Twitter</h1>
+
+    <article>
+        <p><strong>Rony Willian</strong> <span>@ronyHD - 10 min</span></p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat, beatae natus, quos quia magnam voluptatem rem assumenda veniam asperiores, ratione a! Quasi officia expedita dicta consequuntur laborum molestias? Atque, cupiditate!</p>
+
+        <br>
+
+        <div class="comentarios">
+            <h3>Comentários:</h3>
+
+            <input name="novo-comentario" type="text" placeholder="Digite o seu comentário">
+
+            <button onclick="adicionarComentario()">Adicionar comentário</button>
+        
+            <br>
+
+            <div id="novos-comentarios"></div>
+        </div>
+    </article>
+
+    <script src="./index.js"></script>
+</body>
+</html>
